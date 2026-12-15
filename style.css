@@ -4,57 +4,68 @@
     box-sizing: border-box;
     font-family: 'Segoe UI', Roboto, sans-serif;
 }
-main{
+
+main {
     flex-grow: 1;
     display: flex;
     justify-content: center;
 }
-.papa{
-    
+
+.papa {
+
     display: flex;
     flex-direction: row;
 }
-.structure{
-    width: 45vw;
+
+.structure {
+    width: 60vw;
     margin-top: 50px;
     height: auto;
     display: flex;
     flex-direction: row;
     border: 1px solid black;
 }
-.filters{
+
+.filters {
     padding: 10px;
     border: 1px solid black;
     display: flex;
     flex-direction: column;
-    
+
     width: 10vw;
     gap: 10px;
 }
-.filter{
+
+.filter {
     display: flex;
     flex-direction: row;
     gap: 5px;
 }
-.price{
+
+.price {
     display: flex;
     flex-direction: column;
     gap: 10px;
 }
-#ot, #do{
+
+#ot,
+#do {
     width: 50%;
 }
-#search{
+
+#search {
     width: 100%;
 }
-.choises{
+
+.choises {
     margin: 5px 10px 0 10px;
     width: 100%;
     height: 100vh;
     display: flex;
     flex-direction: column;
 }
-#games{
+
+#games {
     margin-top: 20px;
     display: flex;
     flex-direction: row;
@@ -62,10 +73,25 @@ main{
     gap: 15px;
     list-style: none;
 }
-.game{
+
+.game {
+    padding: 10px;
+    gap: 5px;
+    border: 1px solid black;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 12px;
+}
+
+.basket {
     padding: 10px;
     border: 1px solid black;
     display: flex;
     flex-direction: column;
     align-items: center;
+    width: 20vw;
+    gap: 10px;
+    font-size: 25px;
 }
