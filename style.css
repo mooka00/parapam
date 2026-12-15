@@ -15,9 +15,9 @@ main{
     flex-direction: row;
 }
 .structure{
-    width: 40vw;
+    width: 45vw;
     margin-top: 50px;
-    
+    height: auto;
     display: flex;
     flex-direction: row;
     border: 1px solid black;
@@ -27,7 +27,7 @@ main{
     border: 1px solid black;
     display: flex;
     flex-direction: column;
-    height: 90vh;
+    
     width: 10vw;
     gap: 10px;
 }
@@ -50,6 +50,22 @@ main{
 .choises{
     margin: 5px 10px 0 10px;
     width: 100%;
+    height: 100vh;
     display: flex;
     flex-direction: column;
+}
+#games{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+}
+.game{
+    padding: 10px;
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
